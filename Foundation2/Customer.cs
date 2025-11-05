@@ -1,0 +1,42 @@
+
+public class Customer
+{
+    private string _name;
+    private Address _address;
+
+    public Customer(string name, Address address)
+    {
+        _name = name;
+        _address = address;
+    }
+
+    public Customer()
+    {
+        
+    }
+
+    public void SetName(string name)
+    {
+        _name = name;
+    }
+
+    public string GetName()
+    {
+        return _name;
+    }
+
+    public void SetAddress(Address address)
+    {
+        _address = address;
+    }
+
+    public string GetAddress()
+    {
+        return _address.GetAddress();
+    }
+    
+    public bool InUSA()
+    {
+        return (_address.IsUSA());
+    }
+}
